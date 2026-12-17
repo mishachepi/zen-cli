@@ -14,6 +14,14 @@ uv tool install git+https://github.com/mishachepi/zen-cli
 uvx --from git+https://github.com/mishachepi/zen-cli zenctl spaces
 ```
 
+## Agent skill
+
+`skills/zen-browser` teaches Claude Code, Codex and pi to use `zenctl`:
+
+```bash
+npx skills add mishachepi/zen-cli -g
+```
+
 ## Commands
 
 | Command | What it does | Zen state |
